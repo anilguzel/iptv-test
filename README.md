@@ -8,13 +8,13 @@ Bu dal GitHub Actions tarafından otomatik yazılır; elle düzenlemeyin.
 Bu bir analizdir; buradaki hiçbir şey emir ya da yatırım tavsiyesi değildir.
 
 ## Durum
-Son çalışma: **Günlük veri toplama**, 2026-12-15 15:45 UTC
+Son çalışma: **Günlük veri toplama**, 2026-12-16 09:38 UTC
 
 ### Veri
 | Kaynak | Hisse | En güncel gün | En geride kalan |
 |---|---|---|---|
-| evds | 2 | 2026-12-15 | hepsi güncel |
-| yahoo_bist | 44 | 2026-12-15 | hepsi güncel |
+| evds | 2 | 2026-12-16 | hepsi güncel |
+| yahoo_bist | 44 | 2026-12-16 | hepsi güncel |
 | yahoo_us | 31 | 2026-12-15 | SKYT (2026-07-30) |
 
 ### Haftalık araştırma
