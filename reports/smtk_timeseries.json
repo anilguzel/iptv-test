@@ -1,6 +1,6 @@
 {
   "mode": "timeseries",
-  "generated_at": "2026-12-12T22:27:00.047693+00:00",
+  "generated_at": "2026-12-19T12:28:43.694938+00:00",
   "meta": {
     "source": "csv",
     "universe": "SMTK",
@@ -43,11 +43,11 @@
       "SMTK"
     ],
     "symbols_skipped_short_history": [],
-    "calendar_weeks": 133,
+    "calendar_weeks": 134,
     "first_week_end": "2024-05-31",
-    "last_week_end": "2026-12-11",
-    "rows": 121,
-    "evaluated_weeks": 42,
+    "last_week_end": "2026-12-18",
+    "rows": 122,
+    "evaluated_weeks": 43,
     "segment": "validation",
     "holdout_locked": true,
     "config": {
@@ -88,31 +88,31 @@
   "strategies": {
     "ridge": {
       "metrics": {
-        "weeks": 42,
-        "mean_weekly_net": -0.005893,
-        "sharpe_annualised": -0.201,
-        "cumulative_net": -0.663548,
-        "max_drawdown": -0.872239,
-        "consistency_13w": 0.0667,
+        "weeks": 43,
+        "mean_weekly_net": -0.005663,
+        "sharpe_annualised": -0.196,
+        "cumulative_net": -0.662044,
+        "max_drawdown": -0.871667,
+        "consistency_13w": 0.0645,
         "per_year": {
           "2025": {
             "weeks": 18,
-            "mean_net": 0.058595,
-            "cum_net": 1.007123
+            "mean_net": 0.058817,
+            "cum_net": 1.016085
           },
           "2026": {
-            "weeks": 24,
-            "mean_net": -0.054259,
-            "cum_net": -0.832371
+            "weeks": 25,
+            "mean_net": -0.052089,
+            "cum_net": -0.83237
           }
         },
-        "hit_rate": 0.4524,
-        "accuracy_pvalue": 0.7796,
-        "mean_ic": -0.1189,
-        "ic_tstat": -0.751,
-        "ic_effective_n": 41.3,
-        "exposure": 0.6667,
-        "mean_turnover": 0.381
+        "hit_rate": 0.4651,
+        "accuracy_pvalue": 0.7288,
+        "mean_ic": -0.0791,
+        "ic_tstat": -0.508,
+        "ic_effective_n": 43.0,
+        "exposure": 0.6512,
+        "mean_turnover": 0.3721
       },
       "equity": [
         {
@@ -181,107 +181,111 @@
         },
         {
           "week_end": "2025-12-19",
-          "cum_net": 0.863698
+          "cum_net": 0.872016
         },
         {
           "week_end": "2025-12-26",
-          "cum_net": 1.007123
+          "cum_net": 1.016085
         },
         {
           "week_end": "2026-01-02",
-          "cum_net": 0.486397
+          "cum_net": 0.49303
         },
         {
           "week_end": "2026-01-09",
-          "cum_net": 0.318059
+          "cum_net": 0.323948
         },
         {
           "week_end": "2026-01-16",
-          "cum_net": 0.349426
+          "cum_net": 0.355448
         },
         {
           "week_end": "2026-01-23",
-          "cum_net": 0.339305
+          "cum_net": 0.345282
         },
         {
           "week_end": "2026-01-30",
-          "cum_net": 0.396571
+          "cum_net": 0.402797
         },
         {
           "week_end": "2026-02-06",
-          "cum_net": -0.341021
+          "cum_net": -0.338081
         },
         {
           "week_end": "2026-02-13",
-          "cum_net": -0.528933
+          "cum_net": -0.526831
         },
         {
           "week_end": "2026-02-20",
-          "cum_net": -0.4831
+          "cum_net": -0.480793
         },
         {
           "week_end": "2026-02-27",
-          "cum_net": -0.570528
+          "cum_net": -0.568611
         },
         {
           "week_end": "2026-03-06",
-          "cum_net": -0.524385
+          "cum_net": -0.522263
         },
         {
           "week_end": "2026-03-13",
-          "cum_net": -0.535611
+          "cum_net": -0.533538
         },
         {
           "week_end": "2026-03-20",
-          "cum_net": -0.549709
+          "cum_net": -0.547699
         },
         {
           "week_end": "2026-03-27",
-          "cum_net": -0.587807
+          "cum_net": -0.585965
         },
         {
           "week_end": "2026-04-02",
-          "cum_net": -0.590898
+          "cum_net": -0.589071
         },
         {
           "week_end": "2026-04-10",
-          "cum_net": -0.431171
+          "cum_net": -0.42863
         },
         {
           "week_end": "2026-04-17",
-          "cum_net": -0.457599
+          "cum_net": -0.455176
         },
         {
           "week_end": "2026-04-24",
-          "cum_net": -0.461667
+          "cum_net": -0.459262
         },
         {
           "week_end": "2026-05-01",
-          "cum_net": -0.542335
+          "cum_net": -0.54029
         },
         {
           "week_end": "2026-05-08",
-          "cum_net": -0.545767
+          "cum_net": -0.543738
         },
         {
           "week_end": "2026-05-15",
-          "cum_net": -0.679739
+          "cum_net": -0.678307
         },
         {
           "week_end": "2026-05-22",
-          "cum_net": -0.661005
+          "cum_net": -0.65949
         },
         {
           "week_end": "2026-05-29",
-          "cum_net": -0.663548
+          "cum_net": -0.662044
         },
         {
           "week_end": "2026-06-05",
-          "cum_net": -0.663548
+          "cum_net": -0.662044
         },
         {
           "week_end": "2026-06-12",
-          "cum_net": -0.663548
+          "cum_net": -0.662044
+        },
+        {
+          "week_end": "2026-06-18",
+          "cum_net": -0.662044
         }
       ],
       "steps": [
@@ -452,57 +456,57 @@
           "week": 80,
           "score": 0.041546,
           "position": 1.0,
-          "outcome": -0.103022,
-          "net": -0.103022
+          "outcome": -0.099019,
+          "net": -0.099019
         },
         {
           "signal_week_end": "2025-12-19",
           "hold_week_end": "2025-12-26",
           "train_max_week": 80,
           "week": 81,
-          "score": 0.030366,
+          "score": 0.030986,
           "position": 1.0,
-          "outcome": 0.076957,
-          "net": 0.076957
+          "outcome": 0.076959,
+          "net": 0.076959
         },
         {
           "signal_week_end": "2025-12-26",
           "hold_week_end": "2026-01-02",
           "train_max_week": 81,
           "week": 82,
-          "score": 0.060206,
+          "score": 0.060226,
           "position": 1.0,
-          "outcome": -0.259439,
-          "net": -0.259439
+          "outcome": -0.259441,
+          "net": -0.259441
         },
         {
           "signal_week_end": "2026-01-02",
           "hold_week_end": "2026-01-09",
           "train_max_week": 82,
           "week": 83,
-          "score": 0.072374,
+          "score": 0.072137,
           "position": 1.0,
-          "outcome": -0.113252,
-          "net": -0.113252
+          "outcome": -0.113248,
+          "net": -0.113248
         },
         {
           "signal_week_end": "2026-01-09",
           "hold_week_end": "2026-01-16",
           "train_max_week": 83,
           "week": 84,
-          "score": 0.035761,
+          "score": 0.0356,
           "position": 1.0,
-          "outcome": 0.023798,
-          "net": 0.023798
+          "outcome": 0.023793,
+          "net": 0.023793
         },
         {
           "signal_week_end": "2026-01-16",
           "hold_week_end": "2026-01-23",
           "train_max_week": 84,
           "week": 85,
-          "score": -0.010281,
+          "score": -0.010267,
           "position": 0.0,
-          "outcome": -0.324014,
+          "outcome": -0.324011,
           "net": -0.0075
         },
         {
@@ -510,99 +514,99 @@
           "hold_week_end": "2026-01-30",
           "train_max_week": 85,
           "week": 86,
-          "score": 0.084491,
+          "score": 0.084502,
           "position": 1.0,
-          "outcome": 0.050258,
-          "net": 0.042758
+          "outcome": 0.050253,
+          "net": 0.042753
         },
         {
           "signal_week_end": "2026-01-30",
           "hold_week_end": "2026-02-06",
           "train_max_week": 86,
           "week": 87,
-          "score": 0.047008,
+          "score": 0.047072,
           "position": 1.0,
-          "outcome": -0.528145,
-          "net": -0.528145
+          "outcome": -0.528143,
+          "net": -0.528143
         },
         {
           "signal_week_end": "2026-02-06",
           "hold_week_end": "2026-02-13",
           "train_max_week": 87,
           "week": 88,
-          "score": 0.018852,
+          "score": 0.018765,
           "position": 1.0,
-          "outcome": -0.285157,
-          "net": -0.285157
+          "outcome": -0.285156,
+          "net": -0.285156
         },
         {
           "signal_week_end": "2026-02-13",
           "hold_week_end": "2026-02-20",
           "train_max_week": 88,
           "week": 89,
-          "score": 0.01817,
+          "score": 0.018414,
           "position": 1.0,
-          "outcome": 0.097296,
-          "net": 0.097296
+          "outcome": 0.097298,
+          "net": 0.097298
         },
         {
           "signal_week_end": "2026-02-20",
           "hold_week_end": "2026-02-27",
           "train_max_week": 89,
           "week": 90,
-          "score": 0.083246,
+          "score": 0.08356,
           "position": 1.0,
-          "outcome": -0.169138,
-          "net": -0.169138
+          "outcome": -0.169139,
+          "net": -0.169139
         },
         {
           "signal_week_end": "2026-02-27",
           "hold_week_end": "2026-03-06",
           "train_max_week": 90,
           "week": 91,
-          "score": 0.02858,
+          "score": 0.028875,
           "position": 1.0,
-          "outcome": 0.10744,
-          "net": 0.10744
+          "outcome": 0.107437,
+          "net": 0.107437
         },
         {
           "signal_week_end": "2026-03-06",
           "hold_week_end": "2026-03-13",
           "train_max_week": 91,
           "week": 92,
-          "score": 0.043318,
+          "score": 0.043571,
           "position": 1.0,
-          "outcome": -0.023602,
-          "net": -0.023602
+          "outcome": -0.023601,
+          "net": -0.023601
         },
         {
           "signal_week_end": "2026-03-13",
           "hold_week_end": "2026-03-20",
           "train_max_week": 92,
           "week": 93,
-          "score": 0.018005,
+          "score": 0.018244,
           "position": 1.0,
-          "outcome": -0.03036,
-          "net": -0.03036
+          "outcome": -0.030357,
+          "net": -0.030357
         },
         {
           "signal_week_end": "2026-03-20",
           "hold_week_end": "2026-03-27",
           "train_max_week": 93,
           "week": 94,
-          "score": 0.031399,
+          "score": 0.031635,
           "position": 1.0,
-          "outcome": -0.084606,
-          "net": -0.084606
+          "outcome": -0.084604,
+          "net": -0.084604
         },
         {
           "signal_week_end": "2026-03-27",
           "hold_week_end": "2026-04-02",
           "train_max_week": 94,
           "week": 95,
-          "score": -0.001285,
+          "score": -0.00114,
           "position": 0.0,
-          "outcome": -0.007257,
+          "outcome": -0.007261,
           "net": -0.0075
         },
         {
@@ -610,29 +614,29 @@
           "hold_week_end": "2026-04-10",
           "train_max_week": 95,
           "week": 96,
-          "score": 0.008877,
+          "score": 0.009044,
           "position": 1.0,
-          "outcome": 0.397935,
-          "net": 0.390435
+          "outcome": 0.397934,
+          "net": 0.390434
         },
         {
           "signal_week_end": "2026-04-10",
           "hold_week_end": "2026-04-17",
           "train_max_week": 96,
           "week": 97,
-          "score": 0.054141,
+          "score": 0.054351,
           "position": 1.0,
-          "outcome": -0.04646,
-          "net": -0.04646
+          "outcome": -0.046461,
+          "net": -0.046461
         },
         {
           "signal_week_end": "2026-04-17",
           "hold_week_end": "2026-04-24",
           "train_max_week": 97,
           "week": 98,
-          "score": -0.003284,
+          "score": -0.003239,
           "position": 0.0,
-          "outcome": -0.201381,
+          "outcome": -0.201379,
           "net": -0.0075
         },
         {
@@ -640,19 +644,19 @@
           "hold_week_end": "2026-05-01",
           "train_max_week": 98,
           "week": 99,
-          "score": 0.001265,
+          "score": 0.00132,
           "position": 1.0,
-          "outcome": -0.142348,
-          "net": -0.149848
+          "outcome": -0.142347,
+          "net": -0.149847
         },
         {
           "signal_week_end": "2026-05-01",
           "hold_week_end": "2026-05-08",
           "train_max_week": 99,
           "week": 100,
-          "score": -0.00993,
+          "score": -0.009873,
           "position": 0.0,
-          "outcome": 0.352706,
+          "outcome": 0.352704,
           "net": -0.0075
         },
         {
@@ -660,29 +664,29 @@
           "hold_week_end": "2026-05-15",
           "train_max_week": 100,
           "week": 101,
-          "score": 0.012748,
+          "score": 0.012904,
           "position": 1.0,
-          "outcome": -0.28744,
-          "net": -0.29494
+          "outcome": -0.287439,
+          "net": -0.294939
         },
         {
           "signal_week_end": "2026-05-15",
           "hold_week_end": "2026-05-22",
           "train_max_week": 101,
           "week": 102,
-          "score": 0.003653,
+          "score": 0.003694,
           "position": 1.0,
-          "outcome": 0.058495,
-          "net": 0.058495
+          "outcome": 0.058494,
+          "net": 0.058494
         },
         {
           "signal_week_end": "2026-05-22",
           "hold_week_end": "2026-05-29",
           "train_max_week": 102,
           "week": 103,
-          "score": -0.037777,
+          "score": -0.037757,
           "position": 0.0,
-          "outcome": 0.230341,
+          "outcome": 0.23034,
           "net": -0.0075
         },
         {
@@ -690,9 +694,9 @@
           "hold_week_end": "2026-06-05",
           "train_max_week": 103,
           "week": 104,
-          "score": -0.019253,
+          "score": -0.019158,
           "position": 0.0,
-          "outcome": 0.389034,
+          "outcome": 0.389035,
           "net": 0.0
         },
         {
@@ -700,40 +704,50 @@
           "hold_week_end": "2026-06-12",
           "train_max_week": 104,
           "week": 105,
-          "score": -0.074329,
+          "score": -0.074404,
           "position": 0.0,
-          "outcome": -0.184376,
+          "outcome": -0.184374,
+          "net": -0.0
+        },
+        {
+          "signal_week_end": "2026-06-12",
+          "hold_week_end": "2026-06-18",
+          "train_max_week": 105,
+          "week": 106,
+          "score": -0.067207,
+          "position": 0.0,
+          "outcome": -0.117126,
           "net": -0.0
         }
       ]
     },
     "always_long": {
       "metrics": {
-        "weeks": 42,
-        "mean_weekly_net": 0.0075,
-        "sharpe_annualised": 0.218,
-        "cumulative_net": -0.574126,
-        "max_drawdown": -0.913428,
-        "consistency_13w": 0.2333,
+        "weeks": 43,
+        "mean_weekly_net": 0.004695,
+        "sharpe_annualised": 0.138,
+        "cumulative_net": -0.622326,
+        "max_drawdown": -0.913041,
+        "consistency_13w": 0.2581,
         "per_year": {
           "2025": {
             "weeks": 18,
-            "mean_net": 0.071927,
-            "cum_net": 1.345193
+            "mean_net": 0.072149,
+            "cum_net": 1.355664
           },
           "2026": {
-            "weeks": 24,
-            "mean_net": -0.04082,
-            "cum_net": -0.818406
+            "weeks": 25,
+            "mean_net": -0.043872,
+            "cum_net": -0.839674
           }
         },
-        "hit_rate": 0.4524,
-        "accuracy_pvalue": 0.7796,
-        "mean_ic": -0.1153,
-        "ic_tstat": -0.734,
-        "ic_effective_n": 42.0,
+        "hit_rate": 0.4419,
+        "accuracy_pvalue": 0.8198,
+        "mean_ic": -0.1424,
+        "ic_tstat": -0.921,
+        "ic_effective_n": 43.0,
         "exposure": 1.0,
-        "mean_turnover": 0.0238
+        "mean_turnover": 0.0233
       },
       "equity": [
         {
@@ -802,107 +816,111 @@
         },
         {
           "week_end": "2025-12-19",
-          "cum_net": 1.177611
+          "cum_net": 1.187329
         },
         {
           "week_end": "2025-12-26",
-          "cum_net": 1.345193
+          "cum_net": 1.355664
         },
         {
           "week_end": "2026-01-02",
-          "cum_net": 0.736758
+          "cum_net": 0.744509
         },
         {
           "week_end": "2026-01-09",
-          "cum_net": 0.540067
+          "cum_net": 0.546947
         },
         {
           "week_end": "2026-01-16",
-          "cum_net": 0.576717
+          "cum_net": 0.583753
         },
         {
           "week_end": "2026-01-23",
-          "cum_net": 0.065839
+          "cum_net": 0.0706
         },
         {
           "week_end": "2026-01-30",
-          "cum_net": 0.119405
+          "cum_net": 0.124401
         },
         {
           "week_end": "2026-02-06",
-          "cum_net": -0.471803
+          "cum_net": -0.469444
         },
         {
           "week_end": "2026-02-13",
-          "cum_net": -0.622422
+          "cum_net": -0.620735
         },
         {
           "week_end": "2026-02-20",
-          "cum_net": -0.585685
+          "cum_net": -0.583833
         },
         {
           "week_end": "2026-02-27",
-          "cum_net": -0.655762
+          "cum_net": -0.654223
         },
         {
           "week_end": "2026-03-06",
-          "cum_net": -0.618776
+          "cum_net": -0.617074
         },
         {
           "week_end": "2026-03-13",
-          "cum_net": -0.627774
+          "cum_net": -0.626111
         },
         {
           "week_end": "2026-03-20",
-          "cum_net": -0.639075
+          "cum_net": -0.637461
         },
         {
           "week_end": "2026-03-27",
-          "cum_net": -0.669611
+          "cum_net": -0.668134
         },
         {
           "week_end": "2026-04-02",
-          "cum_net": -0.672009
+          "cum_net": -0.670543
         },
         {
           "week_end": "2026-04-10",
-          "cum_net": -0.54149
+          "cum_net": -0.539441
         },
         {
           "week_end": "2026-04-17",
-          "cum_net": -0.562792
+          "cum_net": -0.560839
         },
         {
           "week_end": "2026-04-24",
-          "cum_net": -0.650837
+          "cum_net": -0.649277
         },
         {
           "week_end": "2026-05-01",
-          "cum_net": -0.70054
+          "cum_net": -0.699201
         },
         {
           "week_end": "2026-05-08",
-          "cum_net": -0.594919
+          "cum_net": -0.593108
         },
         {
           "week_end": "2026-05-15",
-          "cum_net": -0.711355
+          "cum_net": -0.710065
         },
         {
           "week_end": "2026-05-22",
-          "cum_net": -0.694471
+          "cum_net": -0.693105
         },
         {
           "week_end": "2026-05-29",
-          "cum_net": -0.624095
+          "cum_net": -0.622415
         },
         {
           "week_end": "2026-06-05",
-          "cum_net": -0.477856
+          "cum_net": -0.475522
         },
         {
           "week_end": "2026-06-12",
-          "cum_net": -0.574126
+          "cum_net": -0.572222
+        },
+        {
+          "week_end": "2026-06-18",
+          "cum_net": -0.622326
         }
       ],
       "steps": [
@@ -1073,8 +1091,8 @@
           "week": 80,
           "score": 1.0,
           "position": 1.0,
-          "outcome": -0.103022,
-          "net": -0.103022
+          "outcome": -0.099019,
+          "net": -0.099019
         },
         {
           "signal_week_end": "2025-12-19",
@@ -1083,8 +1101,8 @@
           "week": 81,
           "score": 1.0,
           "position": 1.0,
-          "outcome": 0.076957,
-          "net": 0.076957
+          "outcome": 0.076959,
+          "net": 0.076959
         },
         {
           "signal_week_end": "2025-12-26",
@@ -1093,8 +1111,8 @@
           "week": 82,
           "score": 1.0,
           "position": 1.0,
-          "outcome": -0.259439,
-          "net": -0.259439
+          "outcome": -0.259441,
+          "net": -0.259441
         },
         {
           "signal_week_end": "2026-01-02",
@@ -1103,8 +1121,8 @@
           "week": 83,
           "score": 1.0,
           "position": 1.0,
-          "outcome": -0.113252,
-          "net": -0.113252
+          "outcome": -0.113248,
+          "net": -0.113248
         },
         {
           "signal_week_end": "2026-01-09",
@@ -1113,8 +1131,8 @@
           "week": 84,
           "score": 1.0,
           "position": 1.0,
-          "outcome": 0.023798,
-          "net": 0.023798
+          "outcome": 0.023793,
+          "net": 0.023793
         },
         {
           "signal_week_end": "2026-01-16",
@@ -1123,8 +1141,8 @@
           "week": 85,
           "score": 1.0,
           "position": 1.0,
-          "outcome": -0.324014,
-          "net": -0.324014
+          "outcome": -0.324011,
+          "net": -0.324011
         },
         {
           "signal_week_end": "2026-01-23",
@@ -1133,8 +1151,8 @@
           "week": 86,
           "score": 1.0,
           "position": 1.0,
-          "outcome": 0.050258,
-          "net": 0.050258
+          "outcome": 0.050253,
+          "net": 0.050253
         },
         {
           "signal_week_end": "2026-01-30",
@@ -1143,8 +1161,8 @@
           "week": 87,
           "score": 1.0,
           "position": 1.0,
-          "outcome": -0.528145,
-          "net": -0.528145
+          "outcome": -0.528143,
+          "net": -0.528143
         },
         {
           "signal_week_end": "2026-02-06",
@@ -1153,8 +1171,8 @@
           "week": 88,
           "score": 1.0,
           "position": 1.0,
-          "outcome": -0.285157,
-          "net": -0.285157
+          "outcome": -0.285156,
+          "net": -0.285156
         },
         {
           "signal_week_end": "2026-02-13",
@@ -1163,8 +1181,8 @@
           "week": 89,
           "score": 1.0,
           "position": 1.0,
-          "outcome": 0.097296,
-          "net": 0.097296
+          "outcome": 0.097298,
+          "net": 0.097298
         },
         {
           "signal_week_end": "2026-02-20",
@@ -1173,8 +1191,8 @@
           "week": 90,
           "score": 1.0,
           "position": 1.0,
-          "outcome": -0.169138,
-          "net": -0.169138
+          "outcome": -0.169139,
+          "net": -0.169139
         },
         {
           "signal_week_end": "2026-02-27",
@@ -1183,8 +1201,8 @@
           "week": 91,
           "score": 1.0,
           "position": 1.0,
-          "outcome": 0.10744,
-          "net": 0.10744
+          "outcome": 0.107437,
+          "net": 0.107437
         },
         {
           "signal_week_end": "2026-03-06",
@@ -1193,8 +1211,8 @@
           "week": 92,
           "score": 1.0,
           "position": 1.0,
-          "outcome": -0.023602,
-          "net": -0.023602
+          "outcome": -0.023601,
+          "net": -0.023601
         },
         {
           "signal_week_end": "2026-03-13",
@@ -1203,8 +1221,8 @@
           "week": 93,
           "score": 1.0,
           "position": 1.0,
-          "outcome": -0.03036,
-          "net": -0.03036
+          "outcome": -0.030357,
+          "net": -0.030357
         },
         {
           "signal_week_end": "2026-03-20",
@@ -1213,8 +1231,8 @@
           "week": 94,
           "score": 1.0,
           "position": 1.0,
-          "outcome": -0.084606,
-          "net": -0.084606
+          "outcome": -0.084604,
+          "net": -0.084604
         },
         {
           "signal_week_end": "2026-03-27",
@@ -1223,8 +1241,8 @@
           "week": 95,
           "score": 1.0,
           "position": 1.0,
-          "outcome": -0.007257,
-          "net": -0.007257
+          "outcome": -0.007261,
+          "net": -0.007261
         },
         {
           "signal_week_end": "2026-04-02",
@@ -1233,8 +1251,8 @@
           "week": 96,
           "score": 1.0,
           "position": 1.0,
-          "outcome": 0.397935,
-          "net": 0.397935
+          "outcome": 0.397934,
+          "net": 0.397934
         },
         {
           "signal_week_end": "2026-04-10",
@@ -1243,8 +1261,8 @@
           "week": 97,
           "score": 1.0,
           "position": 1.0,
-          "outcome": -0.04646,
-          "net": -0.04646
+          "outcome": -0.046461,
+          "net": -0.046461
         },
         {
           "signal_week_end": "2026-04-17",
@@ -1253,8 +1271,8 @@
           "week": 98,
           "score": 1.0,
           "position": 1.0,
-          "outcome": -0.201381,
-          "net": -0.201381
+          "outcome": -0.201379,
+          "net": -0.201379
         },
         {
           "signal_week_end": "2026-04-24",
@@ -1263,8 +1281,8 @@
           "week": 99,
           "score": 1.0,
           "position": 1.0,
-          "outcome": -0.142348,
-          "net": -0.142348
+          "outcome": -0.142347,
+          "net": -0.142347
         },
         {
           "signal_week_end": "2026-05-01",
@@ -1273,8 +1291,8 @@
           "week": 100,
           "score": 1.0,
           "position": 1.0,
-          "outcome": 0.352706,
-          "net": 0.352706
+          "outcome": 0.352704,
+          "net": 0.352704
         },
         {
           "signal_week_end": "2026-05-08",
@@ -1283,8 +1301,8 @@
           "week": 101,
           "score": 1.0,
           "position": 1.0,
-          "outcome": -0.28744,
-          "net": -0.28744
+          "outcome": -0.287439,
+          "net": -0.287439
         },
         {
           "signal_week_end": "2026-05-15",
@@ -1293,8 +1311,8 @@
           "week": 102,
           "score": 1.0,
           "position": 1.0,
-          "outcome": 0.058495,
-          "net": 0.058495
+          "outcome": 0.058494,
+          "net": 0.058494
         },
         {
           "signal_week_end": "2026-05-22",
@@ -1303,8 +1321,8 @@
           "week": 103,
           "score": 1.0,
           "position": 1.0,
-          "outcome": 0.230341,
-          "net": 0.230341
+          "outcome": 0.23034,
+          "net": 0.23034
         },
         {
           "signal_week_end": "2026-05-29",
@@ -1313,8 +1331,8 @@
           "week": 104,
           "score": 1.0,
           "position": 1.0,
-          "outcome": 0.389034,
-          "net": 0.389034
+          "outcome": 0.389035,
+          "net": 0.389035
         },
         {
           "signal_week_end": "2026-06-05",
@@ -1323,38 +1341,48 @@
           "week": 105,
           "score": 1.0,
           "position": 1.0,
-          "outcome": -0.184376,
-          "net": -0.184376
+          "outcome": -0.184374,
+          "net": -0.184374
+        },
+        {
+          "signal_week_end": "2026-06-12",
+          "hold_week_end": "2026-06-18",
+          "train_max_week": 105,
+          "week": 106,
+          "score": 1.0,
+          "position": 1.0,
+          "outcome": -0.117126,
+          "net": -0.117126
         }
       ]
     },
     "momentum_4w": {
       "metrics": {
-        "weeks": 42,
-        "mean_weekly_net": 0.003818,
-        "sharpe_annualised": 0.229,
-        "cumulative_net": -0.109629,
-        "max_drawdown": -0.554117,
-        "consistency_13w": 0.2667,
+        "weeks": 43,
+        "mean_weekly_net": 0.001005,
+        "sharpe_annualised": 0.06,
+        "cumulative_net": -0.213908,
+        "max_drawdown": -0.554114,
+        "consistency_13w": 0.2903,
         "per_year": {
           "2025": {
             "weeks": 18,
             "mean_net": 0.01822,
-            "cum_net": 0.294092
+            "cum_net": 0.294094
           },
           "2026": {
-            "weeks": 24,
-            "mean_net": -0.006984,
-            "cum_net": -0.311972
+            "weeks": 25,
+            "mean_net": -0.01139,
+            "cum_net": -0.392554
           }
         },
-        "hit_rate": 0.4286,
-        "accuracy_pvalue": 0.86,
-        "mean_ic": -0.0105,
-        "ic_tstat": -0.066,
-        "ic_effective_n": 42.0,
-        "exposure": 0.4048,
-        "mean_turnover": 0.2143
+        "hit_rate": 0.4186,
+        "accuracy_pvalue": 0.889,
+        "mean_ic": -0.0294,
+        "ic_tstat": -0.189,
+        "ic_effective_n": 43.0,
+        "exposure": 0.4186,
+        "mean_turnover": 0.2093
       },
       "equity": [
         {
@@ -1427,11 +1455,11 @@
         },
         {
           "week_end": "2025-12-26",
-          "cum_net": 0.294092
+          "cum_net": 0.294094
         },
         {
           "week_end": "2026-01-02",
-          "cum_net": -0.041646
+          "cum_net": -0.041647
         },
         {
           "week_end": "2026-01-09",
@@ -1475,55 +1503,59 @@
         },
         {
           "week_end": "2026-03-20",
-          "cum_net": -0.084845
+          "cum_net": -0.084842
         },
         {
           "week_end": "2026-03-27",
-          "cum_net": -0.091709
+          "cum_net": -0.091706
         },
         {
           "week_end": "2026-04-02",
-          "cum_net": -0.091709
+          "cum_net": -0.091706
         },
         {
           "week_end": "2026-04-10",
-          "cum_net": -0.091709
+          "cum_net": -0.091706
         },
         {
           "week_end": "2026-04-17",
-          "cum_net": -0.14072
+          "cum_net": -0.140718
         },
         {
           "week_end": "2026-04-24",
-          "cum_net": -0.313762
+          "cum_net": -0.313759
         },
         {
           "week_end": "2026-05-01",
-          "cum_net": -0.411447
+          "cum_net": -0.411443
         },
         {
           "week_end": "2026-05-08",
-          "cum_net": -0.203861
+          "cum_net": -0.203857
         },
         {
           "week_end": "2026-05-15",
-          "cum_net": -0.209832
+          "cum_net": -0.209828
         },
         {
           "week_end": "2026-05-22",
-          "cum_net": -0.209832
+          "cum_net": -0.209828
         },
         {
           "week_end": "2026-05-29",
-          "cum_net": -0.209832
+          "cum_net": -0.209828
         },
         {
           "week_end": "2026-06-05",
-          "cum_net": 0.091644
+          "cum_net": 0.091649
         },
         {
           "week_end": "2026-06-12",
-          "cum_net": -0.109629
+          "cum_net": -0.109622
+        },
+        {
+          "week_end": "2026-06-18",
+          "cum_net": -0.213908
         }
       ],
       "steps": [
@@ -1694,7 +1726,7 @@
           "week": 80,
           "score": -0.022638,
           "position": 0.0,
-          "outcome": -0.103022,
+          "outcome": -0.099019,
           "net": -0.0
         },
         {
@@ -1702,29 +1734,29 @@
           "hold_week_end": "2025-12-26",
           "train_max_week": 80,
           "week": 81,
-          "score": 0.085359,
+          "score": 0.089362,
           "position": 1.0,
-          "outcome": 0.076957,
-          "net": 0.069457
+          "outcome": 0.076959,
+          "net": 0.069459
         },
         {
           "signal_week_end": "2025-12-26",
           "hold_week_end": "2026-01-02",
           "train_max_week": 81,
           "week": 82,
-          "score": 0.142375,
+          "score": 0.14638,
           "position": 1.0,
-          "outcome": -0.259439,
-          "net": -0.259439
+          "outcome": -0.259441,
+          "net": -0.259441
         },
         {
           "signal_week_end": "2026-01-02",
           "hold_week_end": "2026-01-09",
           "train_max_week": 82,
           "week": 83,
-          "score": -0.179365,
+          "score": -0.175362,
           "position": 0.0,
-          "outcome": -0.113252,
+          "outcome": -0.113248,
           "net": -0.0075
         },
         {
@@ -1732,9 +1764,9 @@
           "hold_week_end": "2026-01-16",
           "train_max_week": 83,
           "week": 84,
-          "score": -0.398756,
+          "score": -0.394748,
           "position": 0.0,
-          "outcome": 0.023798,
+          "outcome": 0.023793,
           "net": 0.0
         },
         {
@@ -1744,7 +1776,7 @@
           "week": 85,
           "score": -0.271937,
           "position": 0.0,
-          "outcome": -0.324014,
+          "outcome": -0.324011,
           "net": -0.0
         },
         {
@@ -1752,9 +1784,9 @@
           "hold_week_end": "2026-01-30",
           "train_max_week": 85,
           "week": 86,
-          "score": -0.672908,
+          "score": -0.672906,
           "position": 0.0,
-          "outcome": 0.050258,
+          "outcome": 0.050253,
           "net": 0.0
         },
         {
@@ -1762,9 +1794,9 @@
           "hold_week_end": "2026-02-06",
           "train_max_week": 86,
           "week": 87,
-          "score": -0.363211,
+          "score": -0.363213,
           "position": 0.0,
-          "outcome": -0.528145,
+          "outcome": -0.528143,
           "net": -0.0
         },
         {
@@ -1772,9 +1804,9 @@
           "hold_week_end": "2026-02-13",
           "train_max_week": 87,
           "week": 88,
-          "score": -0.778104,
+          "score": -0.778108,
           "position": 0.0,
-          "outcome": -0.285157,
+          "outcome": -0.285156,
           "net": -0.0
         },
         {
@@ -1782,9 +1814,9 @@
           "hold_week_end": "2026-02-20",
           "train_max_week": 88,
           "week": 89,
-          "score": -1.087058,
+          "score": -1.087057,
           "position": 0.0,
-          "outcome": 0.097296,
+          "outcome": 0.097298,
           "net": 0.0
         },
         {
@@ -1794,7 +1826,7 @@
           "week": 90,
           "score": -0.665748,
           "position": 0.0,
-          "outcome": -0.169138,
+          "outcome": -0.169139,
           "net": -0.0
         },
         {
@@ -1802,9 +1834,9 @@
           "hold_week_end": "2026-03-06",
           "train_max_week": 90,
           "week": 91,
-          "score": -0.885144,
+          "score": -0.88514,
           "position": 0.0,
-          "outcome": 0.10744,
+          "outcome": 0.107437,
           "net": 0.0
         },
         {
@@ -1812,9 +1844,9 @@
           "hold_week_end": "2026-03-13",
           "train_max_week": 91,
           "week": 92,
-          "score": -0.249558,
+          "score": -0.24956,
           "position": 0.0,
-          "outcome": -0.023602,
+          "outcome": -0.023601,
           "net": -0.0
         },
         {
@@ -1822,19 +1854,19 @@
           "hold_week_end": "2026-03-20",
           "train_max_week": 92,
           "week": 93,
-          "score": 0.011997,
+          "score": 0.011995,
           "position": 1.0,
-          "outcome": -0.03036,
-          "net": -0.03786
+          "outcome": -0.030357,
+          "net": -0.037857
         },
         {
           "signal_week_end": "2026-03-20",
           "hold_week_end": "2026-03-27",
           "train_max_week": 93,
           "week": 94,
-          "score": -0.11566,
+          "score": -0.115659,
           "position": 0.0,
-          "outcome": -0.084606,
+          "outcome": -0.084604,
           "net": -0.0075
         },
         {
@@ -1842,9 +1874,9 @@
           "hold_week_end": "2026-04-02",
           "train_max_week": 94,
           "week": 95,
-          "score": -0.031128,
+          "score": -0.031125,
           "position": 0.0,
-          "outcome": -0.007257,
+          "outcome": -0.007261,
           "net": -0.0
         },
         {
@@ -1852,9 +1884,9 @@
           "hold_week_end": "2026-04-10",
           "train_max_week": 95,
           "week": 96,
-          "score": -0.145825,
+          "score": -0.145823,
           "position": 0.0,
-          "outcome": 0.397935,
+          "outcome": 0.397934,
           "net": 0.0
         },
         {
@@ -1864,38 +1896,38 @@
           "week": 97,
           "score": 0.275712,
           "position": 1.0,
-          "outcome": -0.04646,
-          "net": -0.05396
+          "outcome": -0.046461,
+          "net": -0.053961
         },
         {
           "signal_week_end": "2026-04-17",
           "hold_week_end": "2026-04-24",
           "train_max_week": 97,
           "week": 98,
-          "score": 0.259612,
+          "score": 0.259608,
           "position": 1.0,
-          "outcome": -0.201381,
-          "net": -0.201381
+          "outcome": -0.201379,
+          "net": -0.201379
         },
         {
           "signal_week_end": "2026-04-24",
           "hold_week_end": "2026-05-01",
           "train_max_week": 98,
           "week": 99,
-          "score": 0.142837,
+          "score": 0.142833,
           "position": 1.0,
-          "outcome": -0.142348,
-          "net": -0.142348
+          "outcome": -0.142347,
+          "net": -0.142347
         },
         {
           "signal_week_end": "2026-05-01",
           "hold_week_end": "2026-05-08",
           "train_max_week": 99,
           "week": 100,
-          "score": 0.007746,
+          "score": 0.007748,
           "position": 1.0,
-          "outcome": 0.352706,
-          "net": 0.352706
+          "outcome": 0.352704,
+          "net": 0.352704
         },
         {
           "signal_week_end": "2026-05-08",
@@ -1904,7 +1936,7 @@
           "week": 101,
           "score": -0.037483,
           "position": 0.0,
-          "outcome": -0.28744,
+          "outcome": -0.287439,
           "net": -0.0075
         },
         {
@@ -1912,9 +1944,9 @@
           "hold_week_end": "2026-05-22",
           "train_max_week": 101,
           "week": 102,
-          "score": -0.278463,
+          "score": -0.278461,
           "position": 0.0,
-          "outcome": 0.058495,
+          "outcome": 0.058494,
           "net": 0.0
         },
         {
@@ -1924,7 +1956,7 @@
           "week": 103,
           "score": -0.018588,
           "position": 0.0,
-          "outcome": 0.230341,
+          "outcome": 0.23034,
           "net": 0.0
         },
         {
@@ -1932,10 +1964,10 @@
           "hold_week_end": "2026-06-05",
           "train_max_week": 103,
           "week": 104,
-          "score": 0.354102,
+          "score": 0.354099,
           "position": 1.0,
-          "outcome": 0.389034,
-          "net": 0.381534
+          "outcome": 0.389035,
+          "net": 0.381535
         },
         {
           "signal_week_end": "2026-06-05",
@@ -1944,19 +1976,29 @@
           "week": 105,
           "score": 0.39043,
           "position": 1.0,
-          "outcome": -0.184376,
-          "net": -0.184376
+          "outcome": -0.184374,
+          "net": -0.184374
+        },
+        {
+          "signal_week_end": "2026-06-12",
+          "hold_week_end": "2026-06-18",
+          "train_max_week": 105,
+          "week": 106,
+          "score": 0.493495,
+          "position": 1.0,
+          "outcome": -0.117126,
+          "net": -0.117126
         }
       ]
     },
     "random": {
       "metrics": {
-        "weeks": 42,
-        "mean_weekly_net": -0.008284,
-        "sharpe_annualised": -0.289,
-        "cumulative_net": -0.685037,
-        "max_drawdown": -0.888493,
-        "consistency_13w": 0.0667,
+        "weeks": 43,
+        "mean_weekly_net": -0.008266,
+        "sharpe_annualised": -0.292,
+        "cumulative_net": -0.687394,
+        "max_drawdown": -0.888491,
+        "consistency_13w": 0.0645,
         "per_year": {
           "2025": {
             "weeks": 18,
@@ -1964,18 +2006,18 @@
             "cum_net": 0.617034
           },
           "2026": {
-            "weeks": 24,
-            "mean_net": -0.049805,
-            "cum_net": -0.805222
+            "weeks": 25,
+            "mean_net": -0.048112,
+            "cum_net": -0.806679
           }
         },
-        "hit_rate": 0.4286,
-        "accuracy_pvalue": 0.86,
-        "mean_ic": -0.055,
-        "ic_tstat": -0.349,
-        "ic_effective_n": 42.0,
-        "exposure": 0.3571,
-        "mean_turnover": 0.4048
+        "hit_rate": 0.4419,
+        "accuracy_pvalue": 0.8198,
+        "mean_ic": -0.0319,
+        "ic_tstat": -0.204,
+        "ic_effective_n": 43.0,
+        "exposure": 0.3488,
+        "mean_turnover": 0.4186
       },
       "equity": [
         {
@@ -2072,79 +2114,83 @@
         },
         {
           "week_end": "2026-02-06",
-          "cum_net": -0.249122
+          "cum_net": -0.249119
         },
         {
           "week_end": "2026-02-13",
-          "cum_net": -0.46324
+          "cum_net": -0.463237
         },
         {
           "week_end": "2026-02-20",
-          "cum_net": -0.467266
+          "cum_net": -0.467263
         },
         {
           "week_end": "2026-02-27",
-          "cum_net": -0.467266
+          "cum_net": -0.467263
         },
         {
           "week_end": "2026-03-06",
-          "cum_net": -0.467266
+          "cum_net": -0.467263
         },
         {
           "week_end": "2026-03-13",
-          "cum_net": -0.467266
+          "cum_net": -0.467263
         },
         {
           "week_end": "2026-03-20",
-          "cum_net": -0.487435
+          "cum_net": -0.487431
         },
         {
           "week_end": "2026-03-27",
-          "cum_net": -0.491279
+          "cum_net": -0.491275
         },
         {
           "week_end": "2026-04-02",
-          "cum_net": -0.491279
+          "cum_net": -0.491275
         },
         {
           "week_end": "2026-04-10",
-          "cum_net": -0.491279
+          "cum_net": -0.491275
         },
         {
           "week_end": "2026-04-17",
-          "cum_net": -0.491279
+          "cum_net": -0.491275
         },
         {
           "week_end": "2026-04-24",
-          "cum_net": -0.597541
+          "cum_net": -0.597537
         },
         {
           "week_end": "2026-05-01",
-          "cum_net": -0.60056
+          "cum_net": -0.600555
         },
         {
           "week_end": "2026-05-08",
-          "cum_net": -0.60056
+          "cum_net": -0.600555
         },
         {
           "week_end": "2026-05-15",
-          "cum_net": -0.718371
+          "cum_net": -0.718367
         },
         {
           "week_end": "2026-05-22",
-          "cum_net": -0.720483
+          "cum_net": -0.720479
         },
         {
           "week_end": "2026-05-29",
-          "cum_net": -0.720483
+          "cum_net": -0.720479
         },
         {
           "week_end": "2026-06-05",
-          "cum_net": -0.613838
+          "cum_net": -0.613832
         },
         {
           "week_end": "2026-06-12",
-          "cum_net": -0.685037
+          "cum_net": -0.685032
+        },
+        {
+          "week_end": "2026-06-18",
+          "cum_net": -0.687394
         }
       ],
       "steps": [
@@ -2315,7 +2361,7 @@
           "week": 80,
           "score": -1.344215,
           "position": 0.0,
-          "outcome": -0.103022,
+          "outcome": -0.099019,
           "net": -0.0075
         },
         {
@@ -2325,7 +2371,7 @@
           "week": 81,
           "score": -0.457616,
           "position": 0.0,
-          "outcome": 0.076957,
+          "outcome": 0.076959,
           "net": 0.0
         },
         {
@@ -2335,7 +2381,7 @@
           "week": 82,
           "score": -1.901223,
           "position": 0.0,
-          "outcome": -0.259439,
+          "outcome": -0.259441,
           "net": -0.0
         },
         {
@@ -2345,7 +2391,7 @@
           "week": 83,
           "score": -1.289538,
           "position": 0.0,
-          "outcome": -0.113252,
+          "outcome": -0.113248,
           "net": -0.0
         },
         {
@@ -2355,7 +2401,7 @@
           "week": 84,
           "score": -1.841735,
           "position": 0.0,
-          "outcome": 0.023798,
+          "outcome": 0.023793,
           "net": 0.0
         },
         {
@@ -2365,7 +2411,7 @@
           "week": 85,
           "score": -0.235091,
           "position": 0.0,
-          "outcome": -0.324014,
+          "outcome": -0.324011,
           "net": -0.0
         },
         {
@@ -2375,7 +2421,7 @@
           "week": 86,
           "score": -1.267446,
           "position": 0.0,
-          "outcome": 0.050258,
+          "outcome": 0.050253,
           "net": 0.0
         },
         {
@@ -2385,8 +2431,8 @@
           "week": 87,
           "score": 0.271264,
           "position": 1.0,
-          "outcome": -0.528145,
-          "net": -0.535645
+          "outcome": -0.528143,
+          "net": -0.535643
         },
         {
           "signal_week_end": "2026-02-06",
@@ -2395,8 +2441,8 @@
           "week": 88,
           "score": 0.156751,
           "position": 1.0,
-          "outcome": -0.285157,
-          "net": -0.285157
+          "outcome": -0.285156,
+          "net": -0.285156
         },
         {
           "signal_week_end": "2026-02-13",
@@ -2405,7 +2451,7 @@
           "week": 89,
           "score": -0.186931,
           "position": 0.0,
-          "outcome": 0.097296,
+          "outcome": 0.097298,
           "net": -0.0075
         },
         {
@@ -2415,7 +2461,7 @@
           "week": 90,
           "score": -2.51676,
           "position": 0.0,
-          "outcome": -0.169138,
+          "outcome": -0.169139,
           "net": -0.0
         },
         {
@@ -2425,7 +2471,7 @@
           "week": 91,
           "score": -0.538693,
           "position": 0.0,
-          "outcome": 0.10744,
+          "outcome": 0.107437,
           "net": 0.0
         },
         {
@@ -2435,7 +2481,7 @@
           "week": 92,
           "score": -0.048501,
           "position": 0.0,
-          "outcome": -0.023602,
+          "outcome": -0.023601,
           "net": -0.0
         },
         {
@@ -2445,8 +2491,8 @@
           "week": 93,
           "score": 0.113309,
           "position": 1.0,
-          "outcome": -0.03036,
-          "net": -0.03786
+          "outcome": -0.030357,
+          "net": -0.037857
         },
         {
           "signal_week_end": "2026-03-20",
@@ -2455,7 +2501,7 @@
           "week": 94,
           "score": -1.530136,
           "position": 0.0,
-          "outcome": -0.084606,
+          "outcome": -0.084604,
           "net": -0.0075
         },
         {
@@ -2465,7 +2511,7 @@
           "week": 95,
           "score": -0.477753,
           "position": 0.0,
-          "outcome": -0.007257,
+          "outcome": -0.007261,
           "net": -0.0
         },
         {
@@ -2475,7 +2521,7 @@
           "week": 96,
           "score": -0.978519,
           "position": 0.0,
-          "outcome": 0.397935,
+          "outcome": 0.397934,
           "net": 0.0
         },
         {
@@ -2485,7 +2531,7 @@
           "week": 97,
           "score": -0.808837,
           "position": 0.0,
-          "outcome": -0.04646,
+          "outcome": -0.046461,
           "net": -0.0
         },
         {
@@ -2495,8 +2541,8 @@
           "week": 98,
           "score": 1.060899,
           "position": 1.0,
-          "outcome": -0.201381,
-          "net": -0.208881
+          "outcome": -0.201379,
+          "net": -0.208879
         },
         {
           "signal_week_end": "2026-04-24",
@@ -2505,7 +2551,7 @@
           "week": 99,
           "score": -0.807535,
           "position": 0.0,
-          "outcome": -0.142348,
+          "outcome": -0.142347,
           "net": -0.0075
         },
         {
@@ -2515,7 +2561,7 @@
           "week": 100,
           "score": -0.032522,
           "position": 0.0,
-          "outcome": 0.352706,
+          "outcome": 0.352704,
           "net": 0.0
         },
         {
@@ -2525,8 +2571,8 @@
           "week": 101,
           "score": 0.88439,
           "position": 1.0,
-          "outcome": -0.28744,
-          "net": -0.29494
+          "outcome": -0.287439,
+          "net": -0.294939
         },
         {
           "signal_week_end": "2026-05-15",
@@ -2535,7 +2581,7 @@
           "week": 102,
           "score": -0.5836,
           "position": 0.0,
-          "outcome": 0.058495,
+          "outcome": 0.058494,
           "net": -0.0075
         },
         {
@@ -2545,7 +2591,7 @@
           "week": 103,
           "score": -0.111702,
           "position": 0.0,
-          "outcome": 0.230341,
+          "outcome": 0.23034,
           "net": 0.0
         },
         {
@@ -2555,8 +2601,8 @@
           "week": 104,
           "score": 0.110464,
           "position": 1.0,
-          "outcome": 0.389034,
-          "net": 0.381534
+          "outcome": 0.389035,
+          "net": 0.381535
         },
         {
           "signal_week_end": "2026-06-05",
@@ -2565,27 +2611,37 @@
           "week": 105,
           "score": 0.063782,
           "position": 1.0,
-          "outcome": -0.184376,
-          "net": -0.184376
+          "outcome": -0.184374,
+          "net": -0.184374
+        },
+        {
+          "signal_week_end": "2026-06-12",
+          "hold_week_end": "2026-06-18",
+          "train_max_week": 105,
+          "week": 106,
+          "score": -1.225056,
+          "position": 0.0,
+          "outcome": -0.117126,
+          "net": -0.0075
         }
       ]
     }
   },
   "next_week": {
-    "as_of_week_end": "2026-12-11",
+    "as_of_week_end": "2026-12-18",
     "model": "ridge",
     "symbol": "SMTK",
-    "predicted_excess": -0.046207,
+    "predicted_excess": -0.009,
     "position": "FLAT",
     "coefficients": {
-      "ex_ret_1w": 0.01388,
-      "ex_ret_4w": -0.0083,
-      "ex_ret_12w": -0.01336,
-      "vol_4w": 0.01515,
-      "vol_12w": -0.01742,
-      "log_volume_ratio": -0.05845,
-      "dist_from_12w_high": 0.04219,
-      "range_1w": 0.04206,
+      "ex_ret_1w": 0.01459,
+      "ex_ret_4w": -0.00657,
+      "ex_ret_12w": -0.01593,
+      "vol_4w": 0.0145,
+      "vol_12w": -0.01671,
+      "log_volume_ratio": -0.05946,
+      "dist_from_12w_high": 0.04186,
+      "range_1w": 0.04216,
       "fx_beta_x_trend": 0.0
     },
     "note": "Analitik tahmin — otomatik emir değildir, gelecek garantisi yoktur."
