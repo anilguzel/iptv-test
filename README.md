@@ -8,7 +8,7 @@ Bu dal GitHub Actions tarafından otomatik yazılır; elle düzenlemeyin.
 Bu bir analizdir; buradaki hiçbir şey emir ya da yatırım tavsiyesi değildir.
 
 ## Durum
-Son çalışma: **Günlük veri toplama**, 2027-01-02 02:14 UTC
+Son çalışma: **Haftalık araştırma**, 2027-01-02 13:53 UTC
 
 ### Veri
 | Kaynak | Hisse | En güncel gün | En geride kalan |
@@ -20,24 +20,24 @@ Son çalışma: **Günlük veri toplama**, 2027-01-02 02:14 UTC
 ### Haftalık araştırma
 | Rapor | Tür | Tarih | Model | IC t | Toplam (model) | Seçilen strateji → gelecek hafta |
 |---|---|---|---|---|---|---|
-| bist_likit | sıralama (30/44 elemeden geçti) | 2026-12-26 | FAIL ❌ | 0.21 | -45.6% | **yok** [YOK]: hisse seçme, endeksi tut |
-| smtk_peers | sıralama (15/30 elemeden geçti) | 2026-12-26 | FAIL ❌ | -0.79 | -95.5% | **yok** [YOK]: hisse seçme, endeksi tut |
-| smtk_timeseries | tek hisse | 2026-12-26 | FAIL ❌ | -0.31 | -66.2% | SMTK LONG _(model FAIL: sinyal değil)_ |
+| bist_likit | sıralama (30/44 elemeden geçti) | 2027-01-02 | FAIL ❌ | 0.35 | -29.1% | **yok** [YOK]: hisse seçme, endeksi tut |
+| smtk_peers | sıralama (15/30 elemeden geçti) | 2027-01-02 | FAIL ❌ | -0.85 | -96.2% | **yok** [YOK]: hisse seçme, endeksi tut |
+| smtk_timeseries | tek hisse | 2027-01-02 | FAIL ❌ | -0.29 | -67.3% | SMTK LONG _(model FAIL: sinyal değil)_ |
 
-#### bist_gorunum: gelecek hafta risk (2026-12-24 kapanışı)
-Doğrulama: 466 haftanın %71'inde hareket büyüklüğünü doğru sıraladı (t 12.07); %80'lik aralık gerçekte %77 kapsadı.
+#### bist_gorunum: gelecek hafta risk (2026-12-30 kapanışı)
+Doğrulama: 467 haftanın %71'inde hareket büyüklüğünü doğru sıraladı (t 12.09); %80'lik aralık gerçekte %77 kapsadı.
 | Sıra | Hisse | Beklenen hareket | Olası aralık (%) | Olası aralık (fiyat) |
 |---|---|---|---|---|
-| 1 | ISCTR | ±5.9% | -7.8% … +10.5% | 11.97 – 14.34 |
-| 2 | GUBRF | ±4.9% | -6.5% … +8.7% | 244.16 – 283.63 |
-| 3 | PGSUS | ±4.5% | -6.0% … +8.0% | 155.35 – 178.45 |
-| 4 | FROTO | ±4.4% | -5.8% … +7.8% | 57.45 – 65.78 |
-| 5 | AKSEN | ±4.4% | -5.8% … +7.8% | 57.13 – 65.39 |
-| 6 | HALKB | ±4.4% | -5.8% … +7.8% | 36.28 – 41.53 |
-| 7 | HEKTS | ±4.2% | -5.6% … +7.6% | 1.39 – 1.58 |
-| 8 | EKGYO | ±4.2% | -5.6% … +7.5% | 13.80 – 15.72 |
-| 9 | AEFES | ±4.1% | -5.5% … +7.4% | 13.49 – 15.32 |
-| 10 | ULKER | ±4.1% | -5.4% … +7.3% | 53.34 – 60.51 |
+| 1 | ULKER | ±5.7% | -7.6% … +10.2% | 59.45 – 70.94 |
+| 2 | GUBRF | ±5.4% | -7.2% … +9.7% | 256.43 – 302.92 |
+| 3 | EKGYO | ±4.9% | -6.6% … +8.8% | 14.86 – 17.31 |
+| 4 | ISCTR | ±4.7% | -6.3% … +8.5% | 12.90 – 14.94 |
+| 5 | PGSUS | ±4.7% | -6.2% … +8.4% | 157.71 – 182.31 |
+| 6 | HEKTS | ±4.7% | -6.2% … +8.4% | 1.43 – 1.65 |
+| 7 | HALKB | ±4.7% | -6.2% … +8.3% | 38.24 – 44.15 |
+| 8 | VAKBN | ±4.5% | -5.9% … +8.0% | 25.89 – 29.71 |
+| 9 | AKSEN | ±4.4% | -5.8% … +7.9% | 60.26 – 69.03 |
+| 10 | TOASO | ±4.3% | -5.7% … +7.7% | 285.23 – 325.74 |
 
 #### bist_gorunum: 3-6 aylık sıralama
 En iyi sonuç: göstergeleri birlikte tartan doğrusal model, 13 hafta tutulduğunda. Grubun ortalamasına göre dönem başına +3.3% (yıllık +14.0%), 35 dönemin %63'inde önde; t=2.24 (eşik 2.64); son 2 yılda da tuttu. Güven: ORTA.
